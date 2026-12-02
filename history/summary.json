@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "aplicativo",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "100.00%",
-    "time": 1992,
-    "timeDay": 1311,
-    "timeWeek": 1895,
-    "timeMonth": 2240,
-    "timeYear": 1992,
+    "uptime": "99.51%",
+    "uptimeDay": "64.63%",
+    "uptimeWeek": "94.95%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 1971,
+    "timeDay": 302,
+    "timeWeek": 1697,
+    "timeMonth": 2177,
+    "timeYear": 1971,
     "dailyMinutesDown": {
-      "2026-12-02": 2
+      "2026-12-02": 509
     }
   },
   {
@@ -25,18 +25,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "banco-de-dados",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 515,
-    "timeDay": 373,
-    "timeWeek": 421,
-    "timeMonth": 514,
-    "timeYear": 515,
+    "uptime": "99.51%",
+    "uptimeDay": "64.65%",
+    "uptimeWeek": "94.95%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 510,
+    "timeDay": 223,
+    "timeWeek": 395,
+    "timeMonth": 504,
+    "timeYear": 510,
     "dailyMinutesDown": {
-      "2026-12-02": 2
+      "2026-12-02": 509
     }
   },
   {
@@ -45,16 +45,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "entrar-na-conta",
     "status": "down",
-    "uptime": "67.77%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "99.98%",
+    "uptime": "67.44%",
+    "uptimeDay": "64.66%",
+    "uptimeWeek": "94.95%",
     "uptimeMonth": "68.18%",
-    "uptimeYear": "67.77%",
-    "time": 721,
-    "timeDay": 634,
-    "timeWeek": 801,
-    "timeMonth": 760,
-    "timeYear": 721,
+    "uptimeYear": "67.44%",
+    "time": 715,
+    "timeDay": 234,
+    "timeWeek": 729,
+    "timeMonth": 744,
+    "timeYear": 715,
     "dailyMinutesDown": {
       "2026-11-12": 184,
       "2026-11-11": 1440,
@@ -81,7 +81,7 @@
       "2026-10-21": 1440,
       "2026-10-20": 1440,
       "2026-10-19": 15,
-      "2026-12-02": 2
+      "2026-12-02": 509
     }
   },
   {
@@ -90,16 +90,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "mensagens-em-tempo-real",
     "status": "down",
-    "uptime": "67.77%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
+    "uptime": "67.44%",
+    "uptimeDay": "64.68%",
+    "uptimeWeek": "94.95%",
     "uptimeMonth": "68.18%",
-    "uptimeYear": "67.77%",
-    "time": 433,
-    "timeDay": 318,
-    "timeWeek": 385,
-    "timeMonth": 453,
-    "timeYear": 433,
+    "uptimeYear": "67.44%",
+    "time": 428,
+    "timeDay": 150,
+    "timeWeek": 344,
+    "timeMonth": 440,
+    "timeYear": 428,
     "dailyMinutesDown": {
       "2026-11-12": 184,
       "2026-11-11": 1440,
@@ -126,7 +126,7 @@
       "2026-10-21": 1440,
       "2026-10-20": 1440,
       "2026-10-19": 15,
-      "2026-12-02": 2
+      "2026-12-02": 509
     }
   },
   {
@@ -135,18 +135,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "chamadas-de-voz-e-tela",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 402,
-    "timeDay": 314,
-    "timeWeek": 374,
-    "timeMonth": 401,
-    "timeYear": 402,
+    "uptime": "99.51%",
+    "uptimeDay": "64.69%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 400,
+    "timeDay": 257,
+    "timeWeek": 356,
+    "timeMonth": 396,
+    "timeYear": 400,
     "dailyMinutesDown": {
-      "2026-12-02": 1
+      "2026-12-02": 508
     }
   },
   {
@@ -155,18 +155,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "materiais-e-anexos",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 605,
-    "timeDay": 400,
-    "timeWeek": 505,
-    "timeMonth": 589,
-    "timeYear": 605,
+    "uptime": "99.51%",
+    "uptimeDay": "64.71%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 600,
+    "timeDay": 252,
+    "timeWeek": 469,
+    "timeMonth": 577,
+    "timeYear": 600,
     "dailyMinutesDown": {
-      "2026-12-02": 1
+      "2026-12-02": 508
     }
   },
   {
@@ -175,18 +175,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "assinatura-e-pagamento",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1956,
-    "timeDay": 422,
-    "timeWeek": 1619,
-    "timeMonth": 2050,
-    "timeYear": 1956,
+    "uptime": "99.51%",
+    "uptimeDay": "64.72%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 1934,
+    "timeDay": 148,
+    "timeWeek": 1442,
+    "timeMonth": 1990,
+    "timeYear": 1934,
     "dailyMinutesDown": {
-      "2026-12-02": 1
+      "2026-12-02": 508
     }
   },
   {
@@ -195,18 +195,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "resumos-e-transcricao-por-ia",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 660,
-    "timeDay": 332,
-    "timeWeek": 460,
-    "timeMonth": 615,
-    "timeYear": 660,
+    "uptime": "99.51%",
+    "uptimeDay": "64.74%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 652,
+    "timeDay": 65,
+    "timeWeek": 408,
+    "timeMonth": 597,
+    "timeYear": 652,
     "dailyMinutesDown": {
-      "2026-12-02": 1
+      "2026-12-02": 508
     }
   },
   {
@@ -215,18 +215,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rawlyapp.com.br.ico",
     "slug": "site-publico",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 2219,
-    "timeDay": 1311,
-    "timeWeek": 2144,
-    "timeMonth": 2510,
-    "timeYear": 2219,
+    "uptime": "99.51%",
+    "uptimeDay": "64.75%",
+    "uptimeWeek": "94.96%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 2191,
+    "timeDay": 85,
+    "timeWeek": 1884,
+    "timeMonth": 2431,
+    "timeYear": 2191,
     "dailyMinutesDown": {
-      "2026-12-02": 0
+      "2026-12-02": 508
     }
   },
   {
@@ -235,18 +235,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/rawly-gestao.vercel.app.ico",
     "slug": "painel-de-gestao",
     "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1786,
-    "timeDay": 1150,
-    "timeWeek": 1698,
-    "timeMonth": 1935,
-    "timeYear": 1786,
+    "uptime": "99.51%",
+    "uptimeDay": "64.77%",
+    "uptimeWeek": "94.97%",
+    "uptimeMonth": "98.84%",
+    "uptimeYear": "99.51%",
+    "time": 1764,
+    "timeDay": 104,
+    "timeWeek": 1493,
+    "timeMonth": 1875,
+    "timeYear": 1764,
     "dailyMinutesDown": {
-      "2026-12-02": 0
+      "2026-12-02": 507
     }
   }
 ]

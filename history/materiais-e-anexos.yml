@@ -1,7 +1,7 @@
 url: https://www.rawlyapp.com.br/api/status/arquivos
-status: up
-code: 200
-responseTime: 517
-lastUpdated: 2026-12-01T11:32:34.767Z
+status: down
+code: 402
+responseTime: 283
+lastUpdated: 2026-12-02T10:44:18.460Z
 startTime: 2026-09-21T15:33:42.895Z
 generator: Upptime <https://github.com/upptime/upptime>

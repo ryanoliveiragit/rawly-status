@@ -1,7 +1,7 @@
 url: https://www.rawlyapp.com.br/api/status/banco
 status: down
-code: 402
-responseTime: 133
-lastUpdated: 2027-01-01T03:33:31.722Z
+code: 503
+responseTime: 885
+lastUpdated: 2027-01-02T03:07:18.953Z
 startTime: 2026-09-21T15:33:39.539Z
 generator: Upptime <https://github.com/upptime/upptime>
